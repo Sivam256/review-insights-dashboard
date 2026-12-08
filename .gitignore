@@ -1,0 +1,10 @@
+# Raw data is downloaded by src/download_data.py
+data/raw/*
+!data/raw/.gitkeep
+# Secrets
+.env
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
